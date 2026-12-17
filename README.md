@@ -91,8 +91,8 @@ The objective is to help participants understand GitHub workflows and apply them
 
 **Connect with the Trainer:**
 
-- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/uvesh-ahmad00/)
-- 🌐 [Official Website](https://uvesh-ahmad.github.io/imi_faculty/)
+- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/uvesh-ahmad000/)
+- 🌐 [Official Website](https://uvesh-ahmad.github.io/jmi.faculty/)
 
 ## 🏛️ Organized By
 
